@@ -12,6 +12,7 @@
 
     //Accessing the HueBridge and get the Hue Bridge Infos
     HueBridge hueBridge = bridgeDiscovery.discoverHueBridge(hueBridgeCredentials.getHueBridgeCredentials());
+
     BridgeInfo bridgeInfo = hueBridge.getBridgeInfo();
     log.info("Bridge MAC-Adress: " + bridgeInfo.getMac());
   }
