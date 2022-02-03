@@ -4,5 +4,5 @@
   * [Important Information](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Important-Information)
 ### BridgeAPI
   * [BridgeIP](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
-  * [Username & Clientkey](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Maven-&-Gradle)
+  * [Username & Clientkey](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Username-&-Clientkey)
   * [Bridge Informations](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Maven-&-Gradle)
