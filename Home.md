@@ -7,3 +7,4 @@ Welcome to the LightControllerAPI wiki! An easy to use API to controll lights fr
 ### BridgeAPI
   * [BridgeIP](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Hardware-Requirements)
   * [Username & Clientkey](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Maven-&-Gradle)
+  * [Bridge Informations](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Maven-&-Gradle)
