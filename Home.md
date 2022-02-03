@@ -1,2 +1,3 @@
-Welcome to the LightControllerAPI wiki! </br>
-Here you find all what you need to work with this Library.
+Welcome to the LightControllerAPI wiki!
+
+* [Home] (https://github.com/IBims1ckoky/LightControllerAPI/wiki)
