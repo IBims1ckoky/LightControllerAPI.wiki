@@ -6,3 +6,4 @@
   * [BridgeIP](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
   * [Username & Clientkey](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Username-&-Clientkey)
   * [Bridge Informations](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Bridge-Informations)
+  * [Bridge Scanner](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeScanner-(Credentials))
