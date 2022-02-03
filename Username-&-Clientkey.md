@@ -6,10 +6,11 @@ When you execute the **generateHueBridgeCredentials **Method, make sure that you
 ```java
 @SneakyThrows
   private void createHueBridgeCredentials() {
-    BridgeDiscovery bridgeDiscovery = ServiceAccessor.accessService(BridgeDiscovery.class);
-    String bridgeIp = bridgeDiscovery.discoverBridgeIP();
+    BridgeIpDiscovery bridgeIpDiscovery = ServiceAccessor.accessService(BridgeIpDiscovery.class);
+    BridgeCredentialsDiscovery bridgeCredentialsDiscovery = ServiceAccessor.accessService(BridgeCredentialsDiscovery.class);
+    String bridgeIp = bridgeIpDiscovery.discoverBridgeIP();
 
-    HueBridgeCredentialsResponse keyGenerateResponse = bridgeDiscovery.generateHueBridgeCredentials(bridgeIp);
+    HueBridgeCredentialsResponse keyGenerateResponse = bridgeCredentialsDiscovery.generateHueBridgeCredentials(bridgeIp);
     if (keyGenerateResponse.getRespone().equals(HueBridgeCredentialsResponse.Respone.LINK_BUTTON_NOT_PRESSED)) {
       //Handle here what should happen if the link button was not pressed
       //INFO: The getCredentials() Method returns null and throws an error!
