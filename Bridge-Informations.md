@@ -1,18 +1,19 @@
 ## Usage
 ```java
- @SneakyThrows
+@SneakyThrows
   private void getHueBridgeFromExistingKey() {
-    BridgeDiscovery bridgeDiscovery = ServiceAccessor.accessService(BridgeDiscovery.class);
-    String bridgeIp = bridgeDiscovery.discoverBridgeIP();
-    HueBridgeCredentialsResponse hueBridgeCredentials = bridgeDiscovery.generateHueBridgeCredentials(bridgeIp);
+    BridgeIpDiscovery bridgeIpDiscovery = ServiceAccessor.accessService(BridgeIpDiscovery.class);
+    BridgeCredentialsDiscovery bridgeCredentialsDiscovery = ServiceAccessor.accessService(BridgeCredentialsDiscovery.class);
+    HueBridgeDiscovery hueBridgeDiscovery = ServiceAccessor.accessService(HueBridgeDiscovery.class);
+
+    String bridgeIp = bridgeIpDiscovery.discoverBridgeIP();
+    HueBridgeCredentialsResponse hueBridgeCredentials = bridgeCredentialsDiscovery.generateHueBridgeCredentials(bridgeIp);
     if (hueBridgeCredentials.getRespone().equals(HueBridgeCredentialsResponse.Respone.LINK_BUTTON_NOT_PRESSED)) {
       // Credentials could not created
       return;
     }
 
-    //Accessing the HueBridge and get the Hue Bridge Infos
-    HueBridge hueBridge = bridgeDiscovery.discoverHueBridge(hueBridgeCredentials.getHueBridgeCredentials());
-
+    HueBridge hueBridge = hueBridgeDiscovery.discoverHueBridge(hueBridgeCredentials.getHueBridgeCredentials());
     BridgeInfo bridgeInfo = hueBridge.getBridgeInfo();
     log.info("Bridge MAC-Adress: " + bridgeInfo.getMac());
   }
