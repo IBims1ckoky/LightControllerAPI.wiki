@@ -3,6 +3,7 @@ The current BridgeCredentaislScanner is deprecated. It will be replaced with the
 
 ## Usage
 ```java
+@Deprecated
 void startScanning() {
     BridgeDiscovery bridgeDiscovery = ServiceAccessor.accessService(BridgeDiscovery.class);
     String bridgeIp = bridgeDiscovery.discoverBridgeIP();
