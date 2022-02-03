@@ -4,15 +4,14 @@ The BridgeDiscoveryService scans the network for a HueBridge. This also works wi
 
 ## Usage
 ```java
-@SneakyThrows
+  @SneakyThrows
   private void discoverBridgeIP() {
-    BridgeDiscovery bridgeDiscovery = ServiceAccessor.accessService(BridgeDiscovery.class);
-    AsyncBridgeDiscovery asyncBridgeDiscovery = ServiceAccessor.accessService(AsyncBridgeDiscovery.class);
+    BridgeIpDiscovery bridgeIpDiscovery = ServiceAccessor.accessService(BridgeIpDiscovery.class);
 
-    String bridgeIp = bridgeDiscovery.discoverBridgeIP(); //Sync
-    List<String> bridgeIps = bridgeDiscovery.discoverAllBridgeIPs(); //Sync
+    String bridgeIp = bridgeIpDiscovery.discoverBridgeIP(); //Sync
+    List<String> bridgeIps = bridgeIpDiscovery.discoverAllBridgeIPs(); //Sync
 
-    String asyncBridgeIp = asyncBridgeDiscovery.discoveryBridgeIPAsync().get(); //Async
-    List<String> asyncBridgeIps = asyncBridgeDiscovery.discoverAllBridgeIPsAsync().get(); //Async
+    String asyncBridgeIp = bridgeIpDiscovery.discoveryBridgeIPAsync().get(); //Async
+    List<String> asyncBridgeIps = bridgeIpDiscovery.discoverAllBridgeIPsAsync().get(); //Async
   }
 ```
