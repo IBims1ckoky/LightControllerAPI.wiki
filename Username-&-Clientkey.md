@@ -1,6 +1,6 @@
 ## Info
-You dont need to do that every Time! When you already know you Credentials (IP, Username, Clientkey) you can skip this Step. <br/>
-When you execute the generateHueBridgeCredentials Method, make sure that you pressed the Link Button on your Bridge a few Seconds ago. Otherwise the Response returns you "LINK_BUTTON_NOT_PRESSED" and throws an error, if you still want to get the Credentials.
+You dont need to do that every Time! When you already know you **Credentials (IP, Username, Clientkey)** you can skip this Step. <br/>
+When you execute the **generateHueBridgeCredentials **Method, make sure that you **pressed the Link Button on your Bridge** a few Seconds ago. Otherwise the Response returns you **"LINK_BUTTON_NOT_PRESSED"** and throws an error, if you still want to get the Credentials.
 
 ## Usage
 ```java
