@@ -9,3 +9,9 @@ Welcome to the LightControllerAPI wiki! An easy to use API to controll lights fr
   * [Username & Clientkey](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Username-&-Clientkey)
   * [Bridge Informations](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Bridge-Informations)
   * [Bridge Scanner](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeScanner-(Credentials))
+### LampAPI
+  * [Get All Lamps](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
+  * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
+  * [Brightness]()
+  * [Turn On & Off]()
+  * [Other Updates]()
