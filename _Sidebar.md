@@ -12,4 +12,4 @@
   * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-by-Name)
   * [Lamp Brightness](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-Brightness)
   * [Turn Lamps On & Off](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Turn-Lamps-On-&-Off)
-  * [Other Updates]()
+  * [General Lamp Updating](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Other-Lamp-Updates)
