@@ -6,4 +6,10 @@
   * [BridgeIP](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
   * [Username & Clientkey](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Username-&-Clientkey)
   * [Bridge Informations](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Bridge-Informations)
-  * [Bridge Scanner (Deprecated)](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeScanner-(Credentials))
+  * [Bridge Scanner](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeScanner-(Credentials))
+### LampAPI
+  * [Get All Lamps](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
+  * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
+  * [Brightness]()
+  * [Turn On & Off]()
+  * [Other Updates]()
