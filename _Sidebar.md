@@ -9,7 +9,7 @@
   * [Bridge Scanner](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeScanner-(Credentials))
 ### LampAPI
   * [Get All Lamps](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-All-Lamps)
-  * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
+  * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-by-Name)
   * [Brightness]()
   * [Turn On & Off]()
   * [Other Updates]()
