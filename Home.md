@@ -11,7 +11,7 @@ Welcome to the LightControllerAPI wiki! An easy to use API to controll lights fr
   * [Bridge Scanner](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeScanner-(Credentials))
 ### LampAPI
   * [Get All Lamps](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-All-Lamps)
-  * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/BridgeIP)
+  * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-by-Name)
   * [Brightness]()
   * [Turn On & Off]()
   * [Other Updates]()
