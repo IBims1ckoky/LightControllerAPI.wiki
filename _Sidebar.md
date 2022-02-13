@@ -15,3 +15,4 @@
   * [General Lamp Updating](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Other-Lamp-Updates)
 ### LampAPI
   * [Get All Rooms](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-All-Rooms)
+  * [Get Room by Name or ID](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-Rooms-by-Name)
