@@ -13,6 +13,6 @@
   * [Lamp Brightness](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-Brightness)
   * [Turn Lamps On & Off](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Turn-Lamps-On-&-Off)
   * [General Lamp Updating](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Other-Lamp-Updates)
-### LampAPI
+### RoomAPI
   * [Get All Rooms](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-All-Rooms)
   * [Get Room by Name or ID](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-Rooms-by-Name)
