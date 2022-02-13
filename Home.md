@@ -13,4 +13,4 @@ Welcome to the LightControllerAPI wiki! An easy to use API to controll lights fr
   * [Lamp by Name](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-by-Name)
   * [Lamp Brightness](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Lamp-Brightness)
   * [Turn Lamps On & Off](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Turn-Lamps-On-&-Off)
-  * [Other Updates]()
+  * [Other Updates](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Other-Lamp-Updates)
