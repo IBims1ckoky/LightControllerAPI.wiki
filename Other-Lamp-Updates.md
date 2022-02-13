@@ -6,7 +6,7 @@ All Updates kann be done Sync and Async.
 ```java
 private void updateLamp(final HueBridge hueBridge) {
   HueLamp hueLamp = hueBridge.getLampByName("Max Bett").get();
-  hueLamp.updateSync(LampUpdateType.COLOR, HueColor.ORANGE);
+  hueLamp.updateSync(LampUpdateType.COLOR, Color.RED);
   hueLamp.updateSync(LampUpdateType.BRIGHTNESS, 100);
   hueLamp.updateSync(LampUpdateType.COLOR_TEMPERATURE, 500);
   hueLamp.updateSync(LampUpdateType.ENABLE, true);
