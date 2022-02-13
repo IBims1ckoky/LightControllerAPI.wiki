@@ -14,4 +14,4 @@ private void updateRooms(final HueBridge hueBridge) {
     hueRoom.updateRoomLamps(LampUpdateType.BRIGHTNESS, 50);
   });
 }
-``
+```
