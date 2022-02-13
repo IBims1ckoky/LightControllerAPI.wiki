@@ -17,3 +17,4 @@ Welcome to the LightControllerAPI wiki! An easy to use API to controll lights fr
 ### RoomAPI
   * [Get All Rooms](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-All-Rooms)
   * [Get Room by Name or ID](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Get-Rooms-by-Name)
+  * [Updating Rooms](https://github.com/IBims1ckoky/LightControllerAPI/wiki/Updating-Rooms)
